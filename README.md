@@ -1,24 +1,16 @@
 ## Rob Nash
 
-Senior iOS Engineer. Fifteen years shipping native apps, starting in
-Objective-C in 2011 and moving to Swift in 2016. I work on my own now, with
-AI agents doing a large share of the work, and I write down what actually
-breaks.
+AI Native Product Engineer in Cardiff, UK. I build products with AI. I decide what ships.
 
-iOS work, written up:
-https://async-digital.com/case-studies/
+In 2026 I shipped a Mac app, an iPhone app, a TypeScript web app, MCP apps, a GitHub Action and a book, with AI agents writing the code. Before that I spent fifteen years shipping native iOS apps, starting in Objective-C in 2011 and moving to Swift in 2016.
 
-CV, and the engineering work it links to:
-https://cv.async-digital.com/
+- [My iOS work](https://nashy.solutions/ios/)
+- [CV](https://cv.async-digital.com/)
+- [Products and tools](https://products.async-digital.com/)
+- [Working notes](https://async-digital.com/notes/)
 
-Alongside the app work I spend time on the system around the model rather
-than the model itself: how sessions hand off to each other, where the rules
-live, how a memory store stays true, and which checks earn their place when
-nobody is reading the output line by line. That system is called Ordova. It
-is private, but I document how it works as I go, in the working notes:
-https://async-digital.com/notes/
+The agents work inside Ordova, a system of rules, checks and gates I built to keep their output honest. Ordova is private, and I write about how it works in the notes.
 
-The Swift packages here are from client and product work, and most of them
-are still in use.
+Some of the Swift packages here are archived, and those are no longer maintained.
 
-Cardiff, UK. Async Digital Ltd.
+Async Digital Ltd.
